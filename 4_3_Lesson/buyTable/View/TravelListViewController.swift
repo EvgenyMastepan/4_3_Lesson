@@ -36,7 +36,6 @@ class TravelListViewController: UIViewController {
         super.viewDidLoad()
         setupNavigationBarWithImage()
         setupPresenter()
-//        setupUI()
         setupConstraints()
         
     }
@@ -191,9 +190,3 @@ extension TravelListViewController: TravelListModelProtocol {
     }
 }
 
-extension NSShadow {
-    func apply(_ block: (NSShadow) -> Void) -> NSShadow {
-        block(self)
-        return self
-    }
-}
